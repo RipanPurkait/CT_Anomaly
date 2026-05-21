@@ -1,0 +1,16 @@
+# Virtual Environment
+ctenv/
+
+# Datasets
+data/
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db
